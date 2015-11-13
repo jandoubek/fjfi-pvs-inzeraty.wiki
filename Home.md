@@ -20,11 +20,11 @@ Toto je rozcestnik/landing page pro cely projekt
 * max 5 kategorii + kategorie *Uvodni stranka*
 * kategorie barevne odliseny (inzeraty nesou barvu kategorie)
 * menu nahore
-* po kliknuti na inzerat => POP UP vs nova stranka **NEDORESENO**
+* po kliknuti na inzerat => POP UP vs nova stranka **!!! NEDORESENO**
 * editace inzeratu ve stejnem okne
 * jednoduchy ucet/profil uzivatele, propojeno s facebookem
 * miniatury inzeratu maji fixni stejnou velikost
-* **obsahu miniatury se vyjasni za chodu projektu**
+* **!! obsahu miniatury se vyjasni za chodu projektu**
 * diskuze u inzeratu
 * zobrazit info o uzivateli
 
