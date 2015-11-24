@@ -22,7 +22,7 @@ Toto je rozcestnik/landing page pro cely projekt
 * miniatury inzeratu maji fixni stejnou velikost
 * **!! obsahu miniatury se vyjasni za chodu projektu**
 * po kliknuti na inzerat se rozbali
-* po kliknuti na inzerat => POP UP vs nova stranka **!!! NEDORESENO**
+* po kliknuti na inzerat => POP UP ~~vs nova stranka **!!! NEDORESENO**~~
 * diskuze u inzeratu
 * editace inzeratu ve stejnem okne
 * zobrazit info o uzivateli
