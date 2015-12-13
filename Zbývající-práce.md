@@ -1,6 +1,6 @@
 - novy inzerat
 - vypis miniatur inzeratu dle skupiny z DB
-(- moje inzeraty)
+- (moje inzeraty)
 
 ***
 
@@ -11,4 +11,4 @@
 ***
 
 - uzavreni inzeratu autorem
-(- ? smazani inzeratu?)
+- (? smazani inzeratu ?)
